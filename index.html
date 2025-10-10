@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heri Susanto Portofolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar container">
+      <h1 class="logo">
+        <img src="https://pmb.polteklpp.ac.id/wp-content/uploads/2025/03/IMG_2043.jpg" alt="Logo" class="logo-img" />
+      </h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profil Kami</a></li>
+        <li><a href="#">Portofolio</a></li>
+        <li><a href="#contact">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-dapenbun">
+      <img src="https://i.ibb.co/K245w9t/dapenbun-bg-image.jpg" alt="Gambar Hero Dapenbun" class="hero-main-image" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h2 id="greeting">Hallo , Welcome to Website</h2>
+        <p>DAPENBUN merupakan Dana Pensiun Pemberi Kerja yang mengelola Program Pensiun Manfaat Pasti (PPMP) karyawan PT Perkebunan Nusantara dan afiliasi Sebagai Pendiri adalah PT Perkebunan Nusantara III (Persero) dan 9 Pemberi Kerja yang lain sebagai Mitra Pendiri yang terdiri dari PT Perkebunan Nusantara I Regional 1 s.d 8, PT Perkebunan Nusantara IV Regional 1 s.d 5, PT Sinergi Gula Nusantara, Lembaga Pendidikan Perkebunan (LPP), PT Riset Perkebunan Nusantara (PT RPN), PT Kharisma Pemasaran Bersama Nusantara (PT KPBN), PT Nusantara Medika Utama (PT NMU), PT Nusantara Sebelas Medika (PT NSM), dan PT Rolas Nusantara Medika (PT RNM).
+        </p>
+      </div>
+    </section>
+
+    <section class="headquarter container">
+      <h2>Our Headquarter</h2>
+      <div class="cities">
+        <div class="city">
+          <div class="circle" style="background-image: url('https://lh3.googleusercontent.com/gps-cs-s/AC9h4nolrJZuBRhDmhiVr8xFaHnOUMhsNdbyubfkVQGh3FwuLXSJ1nnyuzn0UBQ88OsSaLeEmRV02NwZbH_K854gkEdPSgeSDOv4vFMLdMA8sTurD9NzKvglQwjKjgZ7ugd_TlB8pGDs=w243-h304-n-k-no-nu');"></div>
+          <p>Jakarta</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Message Us</h2>
+      <div class="form-wrapper">
+        <form id="contactForm">
+          <label>Nama:</label>
+          <input type="text" id="fullName" required />
+
+          <label>Tanggal Lahir:</label>
+          <input type="date" id="dob" required />
+
+          <label>Jenis Kelamin:</label>
+          <div class="gender">
+            <label><input type="radio" name="gender" value="Laki-laki" required /> Laki-laki</label>
+            <label><input type="radio" name="gender" value="Perempuan" required /> Perempuan</label>
+          </div>
+
+          <label>Pesan:</label>
+          <textarea id="message" required></textarea>
+
+          <button type="submit">Kirim</button>
+        </form>
+
+        <div id="submittedPreview" class="preview-box">
+          <p>Belum ada pesan terkirim.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by ResulJ © 2025</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
